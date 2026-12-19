@@ -1,0 +1,9 @@
+-source
+8
+-target
+8
+-bootclasspath
+/tmp/android34.jar
+-d
+/tmp/classes
+@/tmp/files3.txt

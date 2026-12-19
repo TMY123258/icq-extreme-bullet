@@ -1,0 +1,12 @@
+-nowarn
+-source
+8
+-target
+8
+-bootclasspath
+/tmp/android34.jar
+-sourcepath
+/sdcard/工作区/源码区「做出来的源码放这里」/项目二/怒川自动注入_27.0_反编译/sources
+-d
+/tmp/out3
+@/tmp/files3.txt
